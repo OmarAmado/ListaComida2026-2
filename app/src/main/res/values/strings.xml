@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ListaComida2026-2</string>
+
+    <string name="desayuno_name">Desayunos</string>
+    <string name="hamburguer_name">Hamburguesa</string>
+    <string name="pizza_name">Pizza</string>
+    <string name="postre_name">Postres</string>
+    <string name="pozole_name">Pozole</string>
+    <string name="tacos_name">Tacos</string>
+
+    <string name="desayuno">Desayunos en Familia</string>
+    <string name="hamburguer">Hamburguesa extra grande</string>
+    <string name="pizza">Pizzas a la Orden</string>
+    <string name="postre">Disfruta de los postres</string>
+    <string name="pozole">Cualquier día es noche Mexicana con un rico Pozole</string>
+    <string name="tacos">Tacos de Guisado</string>
+</resources>
